@@ -1,1 +1,42 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My Image Gallery</h1>
+    <p>Welcome to my photo gallery</p>
+<div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('animals')">Animals</button>
+    <button onclick="filterImages('places')">Places</button>
+</div>
+    <div class="gallery">
+
+        <img class="nature" src="https://picsum.photos/id/1015/400/300" onclick="openImage(this)">
+        <img class="nature" src="https://picsum.photos/id/1016/400/300" onclick="openImage(this)">
+        <img class="animals" src="https://picsum.photos/id/1025/400/300" onclick="openImage(this)">
+        <img class="places" src="https://picsum.photos/id/1035/400/300" onclick="openImage(this)">
+        <img class="places" src="https://picsum.photos/id/1043/400/300" onclick="openImage(this)">
+        <img class="animals" src="https://picsum.photos/id/1050/400/300" onclick="openImage(this)">
+
+    </div>
+
+   <div id="lightbox" onclick="closeImage()">
+
+    <span class="close" onclick="closeImage()">×</span>
+
+    <button class="prev" onclick="event.stopPropagation(); changeImage(-1)">❮</button>
+
+    <img id="largeImage" onclick="event.stopPropagation()">
+
+    <button class="next" onclick="event.stopPropagation(); changeImage(1)">❯</button>
+
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
